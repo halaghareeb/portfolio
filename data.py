@@ -30,8 +30,7 @@ PROFILE = {
     "role": "Geospatial Engineer",
     "photo": "/static/images/profile.jpeg",
     "sub": "Turning complex data into clear insights by delivering robust solutions and Insights that create real-world impact.",
-    "skills": ["GeoAI", "Machine learning", "Python", "Data analytics",
-               "Smart Cities", "Sustainability and conservation"],
+    "skills": ["GeoAI", "Machine learning", "Python", "Data analytics"],
 }
 
 EDUCATION = [
