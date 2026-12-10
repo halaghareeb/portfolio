@@ -59,7 +59,7 @@ EDUCATION = [
         "title": "9-Month Diploma Scholarship in Geoinformatics",
         "date": "Sep 2019 – Jun 2020",
         "institutions": ["Information Technology Institute (ITI), Egypt"],
-        "highlights": [{"text": "Graduation project (Not formally graded): A road-maintenance web application, "
+        "highlights": [{"text": "Graduation project: A road-maintenance web application, "
                                 "a collaboration with Namaa Company."}],
         "topics": ["GIS", "Computer Networks", "Programming & Scripting (C#, Python, .NET, MERN)",
                    "Client-Side Technologies", "Machine Learning (SAS)", "Remote Sensing",
@@ -70,8 +70,10 @@ EDUCATION = [
         "date": "Sep 2014 – Jul 2019",
         "institutions": ["Faculty of Engineering at Shoubra, Benha University, Egypt"],
         "highlights": [
-            {"text": "Graduation project (grade: Excellent): developed a GIS-based framework to identify "
+            {"text": "Graduation project: Developed a GIS-based framework to identify "
                      "optimal routes for potential road networks."},
+            {"text": "Overall grade: 76.85% (Very Good)."},
+            {"text": "Graduation project grade: 270/300 (Excellent)."},
             {"text": "Ranked 5th out of 100+ students by cumulative grade over the five-year program."},
         ],
         "topics": ["GIS", "Geospatial Statistics", "Remote Sensing", "Surveying", "3D High-Precision Mapping",
