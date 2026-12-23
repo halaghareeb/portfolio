@@ -1,6 +1,6 @@
 # Hala Ghareeb — Portfolio (Python / Flask)
 
-A light-themed, responsive portfolio website built with Python and Flask.
+A portfolio website built with Python and Flask.
 
 ## Run it
 
@@ -10,7 +10,6 @@ source .venv/bin/activate        # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 python app.py
 ```
-
 Open http://127.0.0.1:5000
 
 ## Edit content
